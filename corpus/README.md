@@ -1,7 +1,7 @@
-# corpus/ — Telegram 群 spam 语料库（I-Lang 格式）
+# corpus/ — Telegram 群 spam 语料库（iLang 格式）
 
 这里保存 antispam.bot（@iLangGuardbot）在真实 Telegram 群里**自动收敛**出来的 spam 硬库，供反 spam 研究、
-学术数据使用，以及让 AI 直接读取学习。文件是 I-Lang v5.0 格式（`::ILANG::v5.0::RULES`，`[TYPE:spam_library]`）。
+学术数据使用，以及让 AI 直接读取学习。文件是 iLang v5.0 格式（`::ILANG::v5.0::RULES`，`[TYPE:spam_library]`）。
 
 ## 怎么来的
 
@@ -38,7 +38,7 @@ venv/bin/python tools/export_corpus.py
 ## 用它
 
 - 做自己的反 spam 兜底：按 `::RULE{hard_judge}` 三条规则实现即可，零外部依赖。
-- 喂给 AI：整个文件就是给模型读的，I-Lang 的 FACT / RULE 块可直接当上下文。
+- 喂给 AI：整个文件就是给模型读的，iLang 的 FACT / RULE 块可直接当上下文。
 - 研究：时间字段是 UTC 日期；`count` 是独立出现次数（同一条文本在不同群、不同时间各算一次）。
 
 许可随仓库。
