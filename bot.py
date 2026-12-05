@@ -714,9 +714,9 @@ async def handle_group_message(update: Update, context: ContextTypes.DEFAULT_TYP
 DM_AUTOREPLY = (
     "我在群里工作，不私聊。\n"
     "把我拉进群、给管理员权限，我自动清广告。\n\n"
-    "关注我们的 X：https://x.com/ai_chuhai\n\n"
+    "关注我们的 X：https://x.com/ilanginc\n\n"
     "I work inside groups, not in DMs. Add me to a group with admin rights and I clean spam automatically.\n"
-    "Follow us on X: https://x.com/ai_chuhai"
+    "Follow us on X: https://x.com/ilanginc"
 )
 
 
