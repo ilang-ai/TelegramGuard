@@ -2,7 +2,7 @@
 
 **A zero-cost, self-converging hard library distilled from a language-model judge, with deterministic fallback and an open corpus in iLang form.**
 
-Zhu, Long Quan (iLang Inc.) — ORCID 0009-0004-4540-8082
+iLang Inc.
 Software: TelegramGuard, concept DOI [10.5281/zenodo.22865154](https://doi.org/10.5281/zenodo.22865154)
 
 > 中文摘要。群反 spam 的判定由一个大模型当裁判完成，但裁判是要钱、会断的。本文描述一种**只做收敛**的自学习方法：裁判每判出一条 spam，归一化后的文本以哈希为主键落库，重复只加计数；联系方式单独抽出。库不参与平时判定，只在裁判不可用时做**确定性容灾硬判**（联系方式命中、文本命中、字符三元组相似度），且只认出现两次以上的条目，使裁判的偶然误判不会被硬化。库每周自动清理并导出为 I-Lang 文件公开发布，供研究、复现和让 AI 直接学习。另附两条进群时的确定性规则：昵称本身就是广告的账号拒绝入群；新成员第一句是「签到」类填充的按机器人处理。本版给出设计与性质；量化结果随后续版本的语料库发布。
