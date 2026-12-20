@@ -26,6 +26,7 @@ Open source (MIT), zero config, self-hostable — the **TelegramGuard** project.
 [![Powered by iLang](https://img.shields.io/badge/powered%20by-iLang%20Spec-blueviolet)](https://ilang.ai)
 [![AI: OpenAI-compatible](https://img.shields.io/badge/AI-OpenAI--compatible-06D6A0)](#self-host)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22865154.svg)](https://doi.org/10.5281/zenodo.22865154)
+[![iLang in use](https://ilang.ai/api/pulse-badge)](https://ilang.ai/pulse/)
 
 [TelegramGuard website](https://antispam.bot/guard/) · [Telegram directory](https://antispam.bot/)
 
